@@ -1,6 +1,6 @@
 # Capstone Overview
 
-SwiftPay – Send Money Screen Design Audit
+## SwiftPay – Send Money Screen Design Audit
 
 ## Background
 
