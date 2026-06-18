@@ -1,7 +1,5 @@
 # Capstone Overview
 
-## Project Title
-
 SwiftPay – Send Money Screen Design Audit
 
 ## Background
